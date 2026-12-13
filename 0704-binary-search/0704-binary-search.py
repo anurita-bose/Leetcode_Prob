@@ -1,0 +1,24 @@
+class Solution(object):
+    def search(self, nums, target):
+        i = 0
+        j = len(nums)-1
+        while i <= j:
+            mid = (i+ j)//2
+            if nums[mid] == target:
+                return mid
+            elif nums[mid]<target:
+                i=mid+1
+            else:
+                j= mid -1
+            # if nums[i] == target:
+            #     return i
+            # if nums[j] == target:
+            #     return j
+            # i+=1
+            # j-=1
+        return -1
+
+
+
+        
+        
